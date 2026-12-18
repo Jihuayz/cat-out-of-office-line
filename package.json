@@ -1,0 +1,14 @@
+{
+  "name": "cat-out-of-office-line",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "The one-line out-of-office auto-reply a cat leaves while its human is on vacation.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
